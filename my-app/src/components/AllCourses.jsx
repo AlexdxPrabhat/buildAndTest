@@ -1,12 +1,14 @@
 import React, { useState,useEffect } from 'react'
 import Course from './Course';
 import axios from 'axios';
+const APIUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+
 
 const AllCourses = () => {
     const [course, setCourse] = useState([]);
 
     useEffect(()=>{
-      axios.get('http://localhost:5000/api/courses')
+      axios.get(`${APIUrl}/api/courses`)
       .then((res)=>{
           setCourse(res.data); 
 

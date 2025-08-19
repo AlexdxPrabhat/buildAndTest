@@ -7,6 +7,8 @@ import {
     Input,
     Button
 } from 'reactstrap';
+const APIUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+
 
 const CourseForm = () => {
     const [formData, setFormData] = useState({
@@ -26,7 +28,7 @@ const CourseForm = () => {
         e.preventDefault();
         try {
             // ✅ if CRA (Create React App) and you set proxy in package.json → "proxy": "http://localhost:5000"
-            const res = await axios.post('/api/courses', formData);
+            const res = await axios.post(`${APIUrl}/api/courses`, formData);
 
             // ✅ If no proxy, use full backend URL:
             // const res = await axios.post('http://localhost:5000/api/courses', formData);
