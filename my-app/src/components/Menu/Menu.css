@@ -1,0 +1,52 @@
+/* Menu.css */
+.menu {
+  background: #2d3748;
+  color: white;
+  width: 240px;
+  height: 100vh;
+  padding: 1.5rem 0;
+  position: fixed;
+}
+
+.menu-header {
+  padding: 0 1.5rem 1.5rem;
+  border-bottom: 1px solid #4a5568;
+}
+
+.menu-header h3 {
+  color: white;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  color: #a0aec0;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background: #4a5568;
+  color: white;
+}
+
+.nav-link.active {
+  background: #4299e1;
+  color: white;
+}
+
+.nav-icon {
+  margin-right: 12px;
+  font-size: 1.1rem;
+}
